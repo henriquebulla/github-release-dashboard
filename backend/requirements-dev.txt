@@ -1,0 +1,9 @@
+# Deps minimas para rodar localmente com SQLite + mock (sem MySQL).
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+httpx
+pyyaml
+python-dotenv
